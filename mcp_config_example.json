@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "neural-knowledge-graph": {
+      "command": "python",
+      "args": ["-m", "src.server"],
+      "cwd": "/path/to/neural-knowledge-graph",
+      "env": {
+        "NKG_DB_PATH": "~/.nkg/knowledge.db"
+      }
+    }
+  }
+}
